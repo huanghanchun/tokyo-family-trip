@@ -102,6 +102,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
 #mealDays h2{font-size:20px}.arrival-item{margin:8px 0}.arrival-item summary{font-weight:700;cursor:pointer}.arrival-item table{width:100%;border-collapse:collapse;font-size:.9em}.arrival-item td,.arrival-item th{padding:3px;border-bottom:1px solid #c6baab;text-align:left}.arrival-item blockquote{margin:10px 0;padding:10px;background:#fff4db}.arrival-item li{margin:.5em 0}nav{overflow-x:auto;white-space:nowrap;scrollbar-width:thin}nav a{flex:none}#download{margin:8px 0}section{scroll-margin-top:5rem}
 @media(max-width:700px){nav .brand{font-size:0}nav .brand b{display:inline;font-size:16px}nav{gap:10px}#map{min-height:0}.meal{grid-template-columns:3.6em minmax(0,1fr)}}
 #food #mealDays{display:grid;gap:1.1rem}#mealDays .day-menu{padding:clamp(14px,3vw,24px);background:#fffcf6;border:3px solid #3e3a39;border-radius:22px;min-width:0}#mealDays .day-menu h3{margin:0 0 .45rem;font-size:1.35rem}#food .meal-entry{padding:.85rem 0;margin:0;border:0;border-top:1px solid #dbd4c8;min-width:0}#food .meal-entry label{display:block;font-size:1.12rem;font-weight:bold}#food .meal-area,#food .meal-note{display:block;margin:.25em 0;font-size:1rem;line-height:1.42;color:#51483e}#food .meal-note{padding:.2em 0}#food .entry-edit{display:flex;gap:.45rem;align-items:center;margin-top:.45rem}#food .entry-edit input{width:100%;min-width:0;flex:1;border:2px solid #6d645d;border-radius:12px;background:white;color:#3e3a39;padding:.65rem;font:inherit;font-size:18px;min-height:48px}#food .entry-edit button{background:#b9daa5;font:inherit;color:#302c2b;border:2px solid #3e3a39;border-radius:12px;min-height:48px;padding:0 .75rem;white-space:nowrap}#food .sync-state{display:block;min-height:0;color:#51483e;font-size:.92rem}#food [hidden]{display:none!important}#food #foodSync{font-size:.95rem}#food input:focus-visible,#food button:focus-visible{outline:3px solid #29708c;outline-offset:2px}
+.wx-card{margin:14px 0 20px;border:3px solid #3e3a39;border-radius:26px;background:#fffcf6;overflow:hidden;box-shadow:3px 4px 0 #3e3a39}
+.wx-head,.wx-body,.wx-foot{padding:12px clamp(14px,3vw,28px)}
+.wx-head,.wx-foot,.wx-sky{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wx-head{background:#a8d3e6;border-bottom:3px solid #3e3a39}
+.wx-head h3{font-size:1.2rem;margin:0}
+.wx-head time{font-variant-numeric:tabular-nums}
+.wx-body{display:flex;gap:12px 28px;flex-wrap:wrap;align-items:center}
+.wx-sky{justify-content:flex-start;font-size:1.45rem}
+.wx-sky svg{width:64px;height:62px}
+.wx-readings{display:flex;flex-wrap:wrap;gap:8px}
+.wx-reading{padding:4px 10px;background:#fff1d2;border-radius:10px}
+.wx-reading:last-child{background:#e5f1f6}
+.wx-tip{width:100%;margin:0;border-left:5px solid #b9daa5;padding-left:10px}
+.wx-foot{font-size:.84rem;border-top:1px dashed #918879}
+.wx-foot button{font:inherit;min-height:44px;color:#3e3a39;background:#fffcf6;border:2px solid;border-radius:14px;padding:5px 14px;cursor:pointer}
+.wx-foot button:disabled{opacity:.65}
 </style>
 <a class="skip" href="#days">跳至每日行程</a><header><nav aria-label="主選單"><a href="#home" class="brand"><b>✿</b> 東京散步日記</a><a href="#flights">航班</a><a href="#days">行程</a><a href="#maps">地圖</a><a href="#food">餐單</a><a href="#arrival">首晚</a><a href="#hotel">住宿</a><a href="#lists">清單</a></nav></header><main id="home">
 <section class="hero"><div class="intro"><div class="eyebrow">TOKYO · DECEMBER 2026</div><h1>東京散步日記</h1><p>12 月 13 日（日）— 12 月 17 日（四）</p><p>五天四夜　／　3 位大人與 1 位小旅人</p><div id="count" class="count">出發日　12.13</div></div>
@@ -112,7 +128,17 @@ OTHER DEALINGS IN THE FONT SOFTWARE. */
 <g fill="#FFFCF6"><path d="M371 228v-62h136v62z"/><path d="M359 165l18-31h121l20 31z" fill="#F6D27A"/><path d="M383 165v62m33-62v62m33-62v62m33-62v62"/><path d="M359 165h159v12q-11 12-22 0-11 12-22 0-11 12-22 0-11 12-22 0-11 12-22 0-11 12-22 0-14 13-27 0z" fill="#F2A497"/></g>
 <path d="M1 265q135-19 296 0t302-3v71H1" fill="#dedfc7"/><path d="M0 291h600M0 301h600" fill="none"/><g class="tram"><path d="M283 206l22-17 24 17m-21-17-19-12 21-11 19 11-21 12" fill="none"/><circle cx="241" cy="286" r="10" fill="#686762"/><circle cx="371" cy="286" r="10" fill="#686762"/><rect x="207" y="207" width="198" height="76" rx="15" fill="#B9DAA5"/><path d="M209 259h194v9H209z" fill="#F6D27A"/><g fill="#e6f4f7"><rect x="218" y="219" width="33" height="30" rx="5"/><rect x="259" y="219" width="33" height="30" rx="5"/><rect x="300" y="219" width="33" height="30" rx="5"/><rect x="343" y="217" width="26" height="59" rx="4"/><rect x="379" y="219" width="17" height="30" rx="4"/></g><circle cx="392" cy="273" r="4" fill="#FFFCF6"/></g><path d="M43 288v-85m-12 4h24v-23H31z" fill="#A8D3E6"/><path d="M472 288v-40m-13 0h26v-22h-26z" fill="#F6D27A"/></g></svg></section>
 <section id="flights"><h2>我的航班<small>FLIGHTS</small></h2><div class="grid"><article class="card flight"><div class="fhead"><b>去程　12.13（日）</b><span>星宇 JX804</span></div><div class="route"><b>15:00</b><i><span>✈</span></i><b>19:00</b></div><div class="airport"><span>桃園 T1</span><span>成田 T2</span></div></article><article class="card flight"><div class="fhead"><b>回程　12.17（四）</b><span>星宇 JX801</span></div><div class="route"><b>13:45</b><i><span>✈</span></i><b>16:50</b></div><div class="airport"><span>成田 T2</span><span>桃園 T1</span></div></article></div><p class="mini">起降時間以各機場當地時間表示；東京比台灣快一小時。</p></section>
-<section id="days"><h2>每日行程<small>ITINERARY</small></h2><div class="tabs" role="tablist" aria-label="行程日期" id="tabs"></div><div class="panel" role="tabpanel" id="timeline" tabindex="0"></div></section>
+<section id="days"><h2>每日行程<small>ITINERARY</small></h2><div class="tabs" role="tablist" aria-label="行程日期" id="tabs"></div><article class="wx-card" aria-labelledby="wx-title">
+<div class="wx-head"><h3 id="wx-title">東京市區天氣</h3><time id="wx-date"></time></div>
+<div class="wx-body"><div class="wx-sky"><svg aria-hidden="true" viewBox="0 0 76 68" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g id="wx-sun"><path d="M28 4v5M6 25h5M10 10l4 4m30-4-4 4m7 12h5"/><circle cx="28" cy="26" r="14" fill="#F6D27A"/></g>
+<path id="wx-cloud" d="M21 44c-15 0-16-20-2-22 4-17 28-18 34-2 16-2 23 23 4 24Z" fill="#fffaf0"/>
+<path id="wx-rain" d="m23 51-4 8m19-8-4 8m19-8-4 8" stroke="#31708b" stroke-width="4"/>
+<path id="wx-snow" d="M22 52v10m-4-7 8 4m0-4-8 4m29-7v10m-4-7 8 4m0-4-8 4" stroke="#31708b"/>
+</svg><strong id="wx-condition"></strong></div>
+<div class="wx-readings"><span class="wx-reading" id="wx-low"></span><span class="wx-reading" id="wx-high"></span><span class="wx-reading" id="wx-prob"></span></div><p class="wx-tip" id="wx-tip"></p></div>
+<div class="wx-foot"><span><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · <span id="wx-status" role="status"></span></span><button type="button" id="wx-refresh">更新預報 ↻</button></div></article>
+<div class="panel" role="tabpanel" id="timeline" tabindex="0"></div></section>
 <section id="arrival"><h2>首晚交通與入住<small>ARRIVAL</small></h2><p>成田 T2 → 指定中心領鑰匙 → 大塚南口。領取地點依 12/11 房東通知。</p><details class="card arrival-item"><summary>12/11（五）先確認領鑰匙地點</summary><p>房東會透過訂房平台傳送領取中心的位置與細節、房號、入住和進房說明。你已向房東確認可以晚間領取。中心位在大塚站和住宿以外，實際最佳轉車站要依地址判斷。</p><p>出發前儲存中心的地圖定位、最近車站、出口及入口照片，另外存好飯店位置。四位旅客都要在抵達前完成登記，請從 Airbnb 私訊開啟連結。若 12/11 還沒收到，可在 Airbnb 對話詢問。</p><p><strong>實際順序</strong>　成田 T2 → 指定中心 → 領鑰匙 → 大塚住宿。下方「日暮里 → 大塚」是直接去住宿的比較路線；只有取鑰匙動線適合時才照走。</p></details><details class="card arrival-item"><summary>下機、出關、買對車票</summary><ol><li><strong>出關。</strong>跟「Arrivals／到着」到入境審查，接著看 JX804 的行李轉盤、領齊託運行李並通過海關，走到第 2 航廈 1F 入境大廳。</li><li><strong>下到 B1。</strong>跟「Railways／鉄道」搭電梯，車站名是「空港第2ビル／Narita Airport Terminal 2·3」。不用去第 1 航廈。在 B1 找「Keisei／京成／Skyliner」售票窗口。</li><li><strong>領鑰匙路線適合經日暮里時</strong>，現場買到日暮里的單程票，要求「乘車券＋Skyliner 指定席」。可用信用卡。第一次帶孩子走，建議出關後才選有座且趕得上的班次。</li><li>若用機器，找標有 Skyliner 的指定席售票機，切換可讀語言，依畫面選「含乘車券」的單程票、下車站、班次、人數和座位，再付款取票。只有在已用 Suica／PASMO 支付京成基本車資時，才只買特急指定席券。單刷交通卡仍需另有指定席券。</li><li><strong>進站上車。</strong>持紙本全票，按閘門圖示使用乘車票，把閘門吐出的票收好，保留到目的站。看出發看板，比對 Skyliner、發車時間、車次及月台；按票面車廂與座位號碼入座。行李放車廂行李區，下車前取回。車頭顯示「京成上野」也會停日暮里。</li></ol>
 <h3>可以直接給售票員看</h3><blockquote lang="ja">次に乗れる日暮里までのスカイライナーをお願いします。乗車券込みで、大人3人と4歳の子ども1人です。子どもにも席を1つお願いします。できれば4人で近くの席をお願いします。</blockquote><p>意思是「請給我們下一班能搭的 Skyliner 到日暮里，含基本車票。三位大人、一位四歲兒童，孩子也要一個座位，希望坐在一起。」若選擇抱坐，最後兩句換成 <span lang="ja">「子どもは膝の上で、席は使いません。」</span></p>
 <h3>成田 T2 → 日暮里｜一般紙票、單程</h3><ul><li>成人每位 ¥2,580（基本車資 ¥1,280＋指定席費 ¥1,300）。</li><li>4 歲孩子自己坐一席 ¥1,290（¥640＋¥650）。全家四席 ¥9,030。</li><li>4 歲孩子由成人陪同、坐腿上且不占指定席時，孩子免費，全家三席 ¥7,740。以上不含 JR 及繞行領鑰匙的車資。</li></ul></details><details class="card arrival-item"><summary>週日晚間可搭的 Skyliner</summary><p>京成週日表。請看「空港第2ビル」出發欄。20:23 和 20:43 可當優先參考，19:00 是班機預定抵達時間。當天請依出關進度、剩餘座位和車站電子看板選車。</p><table><thead><tr><th>車次</th><th>T2 發車</th><th>日暮里抵達</th><th>直接到大塚估計*</th></tr></thead><tbody>
@@ -137,7 +163,7 @@ const days=[
 ['06:45','整理行李','檢查護照、購物品及充電器。'],['07:30','大塚咖啡廳早餐｜店家待選','08:15 回民宿拿行李，完成退房。','步行'],['09:00','大塚出發去機場','山手線至日暮里，再轉 Skyliner 至成田第 2 航廈。班次依當日調整。','JR＋Skyliner'],['10:45','目標抵達成田第 2 航廈','報到、托運、出境，按登機證時間前往登機口。'],['13:45','星宇 JX801 起飛','從成田返回桃園。','飛機'],['16:50','抵達桃園第 1 航廈','台灣當地時間。']]]];
 const weekdays='日一二三四',tabs=document.querySelector('#tabs'),panel=document.querySelector('#timeline');
 const badge=(s,c='')=>'<span class="tag '+c+'">'+s+'</span>';
-function select(i){[...tabs.children].forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});panel.setAttribute('aria-labelledby','day'+i);const [title,note,rows]=days[i];panel.innerHTML='<small class="stamp">12.'+(13+i)+'（'+weekdays[i]+'）</small><h3>'+title+'</h3><p class="note">'+note+'</p>'+rows.map(([time,title,desc,mode,must,pending])=>'<div class="row"><div class="tm">'+time+'</div><div class="event"><strong>'+title+'</strong>'+(mode?badge(mode,mode==='步行'?'walk':''):'')+(must?badge('必去','must'):'')+(pending?badge('待預訂','pending'):'')+'<p>'+desc+'</p></div></div>').join('');panel.classList.remove('pop');void panel.offsetWidth;panel.classList.add('pop')}
+function select(i){[...tabs.children].forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});panel.setAttribute('aria-labelledby','day'+i);const [title,note,rows]=days[i];panel.innerHTML='<small class="stamp">12.'+(13+i)+'（'+weekdays[i]+'）</small><h3>'+title+'</h3><p class="note">'+note+'</p>'+rows.map(([time,title,desc,mode,must,pending])=>'<div class="row"><div class="tm">'+time+'</div><div class="event"><strong>'+title+'</strong>'+(mode?badge(mode,mode==='步行'?'walk':''):'')+(must?badge('必去','must'):'')+(pending?badge('待預訂','pending'):'')+'<p>'+desc+'</p></div></div>').join('');panel.classList.remove('pop');void panel.offsetWidth;panel.classList.add('pop');document.dispatchEvent(new Event('trip-day-selected'))}
 days.forEach((_,i)=>{const b=document.createElement('button');b.id='day'+i;b.setAttribute('role','tab');b.setAttribute('aria-controls','timeline');b.innerHTML='12/'+(13+i)+'<span>週'+weekdays[i]+'</span>';b.onclick=()=>select(i);b.onkeydown=e=>{const j=({ArrowRight:(i+1)%5,ArrowLeft:(i+4)%5,Home:0,End:4})[e.key];if(j!==undefined){e.preventDefault();select(j);tabs.children[j].focus()}};tabs.append(b)});select(0);
 const key='tokyo-dec2026-checks-v1';let saved={};try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
 const groups=[['出發前清單',['確認機票與大塚住宿','完成 4 位旅客登記','KKday 購買 12/16 肉桂狗門票（3 大 1 小）','若決定在原宿 SANRIO CAFE 用餐，再確認預約','12/11 查收領鑰匙地址、房號及進房說明','確認首晚交通、宵夜末單與兒童入店時間','12/11 15:00 台灣時間：去程線上報到','12/15 13:45 日本時間：回程線上報到']],['行李清單',['4 本護照與機票資料','日圓、信用卡與交通卡','手機、充電器、行動電源','冬季外套、圍巾與替換衣物','好走的鞋、雨具','孩子的備用衣物、點心與水壺','個人藥品與盥洗用品']]];
@@ -303,6 +329,67 @@ menus.forEach(([title,...rows],day)=>{
 refresh();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
 setInterval(()=>{if(!document.hidden)refresh();},20000);
+})();
+</script>
+<script>
+(() => {
+  const dates = [13,14,15,16,17].map(n => '2026-12-' + n);
+  const endpoint = 'https://api.open-meteo.com/v1/forecast?latitude=35.68&longitude=139.76&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo&start_date=2026-12-13&end_date=2026-12-17';
+  const key = 'tokyo-family:wx:2026-12:v1';
+  const interval = 30 * 60 * 1000;
+  const tripEnd = Date.parse('2026-12-18T00:00:00+09:00');
+  const builtIn = {"at": 1796870213494, "daily": {"time": ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"], "weather_code": [51, 53, 3, 3, 80], "temperature_2m_max": [11.2, 9.5, 8.6, 9.4, 9.2], "temperature_2m_min": [6.1, 7.6, 2.8, 1.6, 5.4], "precipitation_probability_max": [29, 90, 35, 19, 74]}};
+  const get = id => document.getElementById('wx-' + id);
+  const valid = d => dates.every((date,i) => d?.time?.[i] === date &&
+    ['weather_code','temperature_2m_min','temperature_2m_max'].every(k => Number.isFinite(d[k]?.[i])) &&
+    (d.precipitation_probability_max?.[i] === null || Number.isFinite(d.precipitation_probability_max?.[i])));
+  let forecast = builtIn;
+  try {
+    const saved = JSON.parse(localStorage.getItem(key));
+    if (valid(saved?.daily) && saved.at > forecast.at && saved.at <= Date.now()) forecast = saved;
+  } catch {}
+  const labels = {0:'晴天',1:'大致晴朗',2:'晴時多雲',3:'陰天',45:'有霧',48:'有霧',51:'毛毛雨',53:'毛毛雨',55:'毛毛雨',56:'凍毛雨',57:'凍毛雨',61:'小雨',63:'有雨',65:'大雨',66:'凍雨',67:'凍雨',71:'小雪',73:'下雪',75:'大雪',77:'雪粒',80:'短暫陣雨',81:'陣雨',82:'強陣雨',85:'陣雪',86:'強陣雪',95:'雷雨',96:'雷雨伴冰雹',97:'強雷雨',99:'雷雨伴冰雹'};
+  const tasks = ['晚間領鑰匙','去池袋水族館','早上逛築地','步行逛原宿','拖行李去車站'];
+  const clock = new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  let busy = false, failed = false, lastAttempt = 0;
+  function render() {
+    const i = Number(document.querySelector('#tabs [aria-selected="true"]')?.id.slice(3) || 0);
+    const d = forecast.daily, code = d.weather_code[i], low = Math.round(d.temperature_2m_min[i]), prob = d.precipitation_probability_max[i];
+    const snow = [71,73,75,77,85,86].includes(code), wet = code >= 51 && !snow;
+    get('date').dateTime = dates[i];
+    get('date').textContent = '12/' + (13+i) + '（' + '日一二三四'[i] + '）';
+    get('condition').textContent = labels[code] || '天氣預報';
+    for (const [id,show] of [['sun',code<=2],['cloud',code>=2],['rain',wet],['snow',snow]]) get(id).style.display = show ? '' : 'none';
+    get('low').textContent = '最低 ' + low + '°C';
+    get('high').textContent = '最高 ' + Math.round(d.temperature_2m_max[i]) + '°C';
+    get('prob').textContent = '降雨機率 ' + (prob === null ? '待更新' : Math.round(prob) + '%');
+    const advice = snow ? '穿止滑鞋，留意路面積雪。' : wet || prob >= 50 ? '帶折傘，幫小朋友收一件輕便雨衣。' : low <= 5 ? '早晚冷，穿保暖外套，幫小朋友帶帽子。' : '穿方便穿脫的外套，進室內好調整。';
+    get('tip').textContent = tasks[i] + '時，' + advice;
+    const ended = Date.now() >= tripEnd;
+    get('status').textContent = (ended ? '行程已結束 · 留存預報 ' : busy ? '更新中 · 上次取得 ' : failed ? '連線未成功 · 顯示留存預報 ' : '預報取得於 ') + clock.format(forecast.at) + '（東京）';
+    get('refresh').disabled = busy || ended;
+  }
+  async function refresh(force = false) {
+    if (busy || Date.now() >= tripEnd || (!force && Date.now()-lastAttempt < interval)) return;
+    lastAttempt = Date.now(); busy = true; render();
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(),12000);
+    try {
+      const response = await fetch(endpoint,{signal:controller.signal,cache:'no-store',credentials:'omit'});
+      if (!response.ok) throw Error('forecast unavailable');
+      const {daily} = await response.json();
+      if (!valid(daily)) throw Error('incomplete forecast');
+      forecast = {daily,at:Date.now()}; failed = false;
+      try { localStorage.setItem(key,JSON.stringify(forecast)); } catch {}
+    } catch { failed = true; }
+    finally { clearTimeout(timeout); busy = false; render(); }
+  }
+  document.addEventListener('trip-day-selected',render);
+  get('refresh').addEventListener('click',() => refresh(true));
+  window.addEventListener('online',() => refresh(true));
+  document.addEventListener('visibilitychange',() => { if (!document.hidden) refresh(); });
+  setInterval(() => { if (!document.hidden) refresh(); },interval);
+  render(); refresh();
 })();
 </script>
 </html>
